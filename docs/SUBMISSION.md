@@ -1,22 +1,23 @@
-# Toggle Wars submission draft
+# Toggle Wars submission record
 
-**Status: registration completed; source and demo published; project submission blocked by the organizer's current form.**
+**Status: SUBMITTED — solo Track 02 entry; receipt verified on 28 November 2026 at 20:03 IST.**
 
-| Field | Draft value |
+| Field | Submitted value |
 | --- | --- |
 | Project | Studio OS Experiment Pilot |
 | Track | Track 02 — AI Agents and Feature Flags |
-| Author / team | Sarthak Gupta / ZwightX AI Labs |
+| Author / entry | Sarthak Gupta — solo entry |
 | WeMakeDevs registration | **Completed — registered state verified** |
+| WeMakeDevs submission | **SUBMITTED — signed-in receipt verified** |
 | Public GitHub repository | [studio-experiment-pilot](https://github.com/sarthakguptatech7/studio-experiment-pilot) — complete source published and verified |
-| Working demo video | [Published 2:42 walkthrough](../demo/README.md) · [direct video](https://github.com/user-attachments/assets/816d7d2c-d4f7-4e13-bd20-e16857656879) — rendered video verified |
+| Working demo video | [YouTube walkthrough — unlisted, 2:42](https://www.youtube.com/watch?v=kRqebLW4kNU) · [original GitHub video fallback](https://github.com/user-attachments/assets/816d7d2c-d4f7-4e13-bd20-e16857656879) |
 | Hosted preview | [Private rehearsal preview](https://studio-experiment-pilot.sarthakgupta496399.chatgpt.site/) — deployed; owner sign-in required; reviewer access not enabled |
 | Deadline | 29 November 2026, 8:00 PM IST |
 
 The [official rules](https://www.wemakedevs.org/hackathons/flagsmith/rules) require
 a public GitHub repository, a README explaining setup and Flagsmith usage, and a
 short working-project video. Every team member must register. This entry targets
-one track only. Do not replace any pending item with a guessed URL.
+one track only.
 
 ## Short description
 
@@ -150,25 +151,20 @@ and ingestion from a genuinely owned audience surface. Each addition would keep
 provenance and rollback explicit. The current live development integration and
 its captured evidence provide the foundation.
 
-## Remaining entry steps
+## Verified submission
 
-WeMakeDevs registration is complete: the signed-in event page shows
-**Registered** and **Submit your project**. The linked submission page still
-says **No submissions for this one** and presents registrations only. No
-project submission has been accepted.
+The signed-in [WeMakeDevs submission receipt](https://www.wemakedevs.org/hackathons/flagsmith/submit)
+shows **SUBMITTED** for **Studio OS Experiment Pilot**, a **solo Track 02** entry
+filed by **Sarthak Gupta** on **28 November 2026 at 20:03 IST**
+(14:33 UTC). Registration and project submission are complete.
 
 The dedicated public repository linked above contains the complete source,
 tests, setup guide and sanitized evidence, verified against the prepared package.
-The **2:42**
-narrated walkthrough is published through the demo README and the direct video
-link above. Its rendered player loaded successfully. The walkthrough uses
+The **2:42** narrated walkthrough is available through the unlisted YouTube
+link above, with the original GitHub attachment retained as a fallback. The walkthrough uses
 captured states from the real browser run, a synthetic voice and explicit
 synthetic-audience labels.
 
-1. Obtain a working organizer submission route, then enter Track 02 and the final
-   verified repository and video links.
-2. Confirm the form's accepted submission state or receipt. A filled draft,
-   registration confirmation or local build is not submission confirmation.
 
 Use the official event page for the current form state and schedule:
 https://www.wemakedevs.org/hackathons/flagsmith
