@@ -16,9 +16,11 @@ Built for Toggle Wars, **Track 02: AI Agents and Feature Flags**.
 Public repository:
 [studio-experiment-pilot](https://github.com/sarthakguptatech7/studio-experiment-pilot).
 The complete source is published and verified against the tested package.
-The **2:42 narrated demo is published**: [watch the walkthrough](demo/README.md)
-or open the [video attachment](https://github.com/user-attachments/assets/816d7d2c-d4f7-4e13-bd20-e16857656879).
-WeMakeDevs registration is complete; final project submission remains pending.
+The **2:42 narrated demo is published**: [watch on YouTube](https://www.youtube.com/watch?v=kRqebLW4kNU)
+(unlisted), with the [original video attachment](https://github.com/user-attachments/assets/816d7d2c-d4f7-4e13-bd20-e16857656879)
+as a fallback. See the [walkthrough notes](demo/README.md).
+The solo Track 02 entry was **submitted successfully** on 28 November 2026 at
+**20:03 IST**; the signed-in WeMakeDevs receipt shows **SUBMITTED**.
 
 Owner review: [private rehearsal preview](https://studio-experiment-pilot.sarthakgupta496399.chatgpt.site/).
 This deployment requires the owner's ChatGPT sign-in. The source can also be run
@@ -276,7 +278,7 @@ configuration. It does not turn the local live integration into a public service
 | `scripts/mcp.mjs` | Proposal/inspection tools for an external coding agent |
 | `tests/` | Focused core, HTTP, MCP and adapter checks |
 | `docs/LOCAL_FLAGSMITH.md` | Local integration setup and verification procedure |
-| `docs/SUBMISSION.md` | Submission draft and remaining entry requirements |
+| `docs/SUBMISSION.md` | Submitted entry details and verified receipt |
 | `docs/DEMO_SCRIPT.md` | Short working-demo recording plan |
 
 Runtime records live under `data/` and are excluded from source distribution.
